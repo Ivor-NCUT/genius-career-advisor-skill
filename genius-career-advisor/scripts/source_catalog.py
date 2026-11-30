@@ -235,7 +235,10 @@ def self_test() -> None:
     platform_names = [item["name"] for item in bundled_plan["public_platforms"]]
     assert bundled_plan["requires_user_confirmation"] is False
     assert bundled_plan["official_sites_are_searched"] is True
-    assert bundled_plan["official_sites_total"] == bundled_plan["official_sites_selected"]
+    # 快照中的公司招聘官网可以超过 OFFICIAL_SITE_CAP。超过时按查询相关度只取前 N 家，上限本身不变。
+    assert bundled_plan["official_site_cap"] == OFFICIAL_SITE_CAP
+    assert bundled_plan["official_sites_total"] > OFFICIAL_SITE_CAP
+    assert bundled_plan["official_sites_selected"] == OFFICIAL_SITE_CAP
     assert bundled_plan["official_sites_selected"] > 5
     assert "JobRadar" not in platform_names
     assert all("出海聘" not in name for name in platform_names)
@@ -244,7 +247,12 @@ def self_test() -> None:
     assert any("HiringCafe" in name for name in platform_names)
     assert all(item.get("access") != "会员主导" for item in bundled_plan["public_platforms"])
     assert all(item.get("type") == "公司招聘官网" for item in bundled_plan["official_sites"])
-    official_by_name = {item["name"]: item["url"] for item in bundled_plan["official_sites"]}
+    # URL 锁定看完整快照。相关度靠后的官网不会进入本次查询的前 80 家，但链接不能丢。
+    official_by_name = {
+        item["name"]: item["url"]
+        for item in load(DEFAULT_CATALOG)["records"]
+        if item.get("type") == OFFICIAL_TYPE
+    }
     for name in ("优必选 UBTECH", "帕西尼感知 PaXini", "思必驰 AISpeech", "摩尔线程", "普渡科技 Pudu", "曦智科技 Lightelligence", "梅卡曼德 Mech-Mind"):
         assert name in official_by_name, name
         assert "zhiye.com" in official_by_name[name]
