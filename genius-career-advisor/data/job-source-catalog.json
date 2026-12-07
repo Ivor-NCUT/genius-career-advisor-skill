@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_from": "泛函岗位来源多维表格",
-  "generated_at": "2026-08-20",
+  "generated_from": "2026-12-07 本地快照。以 2026-08-20 目录为底，并入此前已在官方招聘页核对、尚未进入 main 的来源，再写入当周新核对的公司。飞书招聘、Moka、北森仅指各公司自己的公开招聘入口。技能运行时只读本文件，不连接飞书。",
+  "generated_at": "2026-12-07",
   "records": [
     {
       "name": "AI 公司找工地图",
@@ -163,7 +163,7 @@
       ],
       "target_audience": "系统/C++、编译器、推理优化、分布式、云原生、数据库与平台工程岗位",
       "direction": "大厂 AI、云计算、产品与工程",
-      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。"
+      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "爱诗科技 PixVerse",
@@ -198,7 +198,7 @@
       ],
       "target_audience": "医疗AI算法、医学影像、数据平台、临床产品、合规与商业化岗位",
       "direction": "基础模型、医疗 AI 与应用",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "百度",
@@ -216,7 +216,7 @@
       ],
       "target_audience": "感知/规划/控制、数据闭环、仿真、车端工程、平台后端与商业化岗位",
       "direction": "大厂 AI、自动驾驶、搜索与工程",
-      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。"
+      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。2026-11-30 已在 talent.baidu.com/jobs/list 确认校招岗位仍开放。"
     },
     {
       "name": "地平线 Horizon Robotics",
@@ -233,7 +233,7 @@
       ],
       "target_audience": "感知/规划/控制、数据闭环、仿真、车端工程、平台后端与商业化岗位",
       "direction": "智能驾驶芯片、算法与平台",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "傅利叶智能",
@@ -319,7 +319,7 @@
       ],
       "target_audience": "多模态、世界模型、数字人、供应链 AI、机器人和 AI 产品人才",
       "direction": "多模态、世界模型、数字人、具身智能、供应链 AI",
-      "risk": "研究院介绍与招聘入口分离，需在京东招聘中按团队和关键词筛选。"
+      "risk": "研究院介绍与招聘入口分离，需在京东招聘中按团队和关键词筛选。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "快手",
@@ -337,7 +337,7 @@
       ],
       "target_audience": "LLM/多模态、Agent后端、RAG/评测、AI产品、数据与增长岗位",
       "direction": "大厂 AI、内容、推荐与产品",
-      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。"
+      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "零次方机器人",
@@ -405,7 +405,7 @@
       ],
       "target_audience": "LLM/多模态、Agent后端、RAG/评测、AI产品、数据与增长岗位",
       "direction": "大厂 AI、金融科技、平台与产品",
-      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。"
+      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "美团 LongCat",
@@ -423,7 +423,7 @@
       ],
       "target_audience": "基础模型、强化学习、多模态、具身智能和大模型系统人才",
       "direction": "基础模型、Agentic RL、多模态、具身、AI Infra",
-      "risk": "专项计划岗位要求高，需以页面最新批次和城市为准。"
+      "risk": "专项计划岗位要求高，需以页面最新批次和城市为准。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "面壁智能 ModelBest",
@@ -460,9 +460,9 @@
     },
     {
       "name": "清程极智",
-      "url": "https://www.qc-ai.cn/",
+      "url": "https://chitu-ai.jobs.feishu.cn/index",
       "type": "公司招聘官网",
-      "intro": "国产算力软件与推理加速方向公司官网。",
+      "intro": "国产算力软件与推理加速公司的官方飞书招聘页。",
       "access": "免费公开",
       "quality": "中高",
       "tags": [
@@ -473,7 +473,7 @@
       ],
       "target_audience": "推理优化、编译器、算力调度、系统软件、平台工程和 AI Infra 人才",
       "direction": "国产算力软件、推理加速、MaaS",
-      "risk": "当前入口偏公司官网，需进一步确认具体在招岗位和投递方式。"
+      "risk": "2026-11-23 已从公司官网改为飞书招聘页，并看到后端、安全、科研和商业化等在招岗位。投递前以该页实时信息为准。"
     },
     {
       "name": "穹彻智能 Noematrix",
@@ -507,13 +507,13 @@
       ],
       "target_audience": "系统/C++、编译器、推理优化、分布式、云原生、数据库与平台工程岗位",
       "direction": "KTransformers、Mooncake、推理系统",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。2026-12-07 /careers、/jobs、/join 会回到官网首页。"
     },
     {
       "name": "生数科技 ShengShu",
-      "url": "https://www.genspi.com/zh/about/",
+      "url": "https://shengshu.jobs.feishu.cn/index/",
       "type": "公司招聘官网",
-      "intro": "多模态生成公司官网与团队入口",
+      "intro": "多模态生成公司的官方飞书招聘页。",
       "access": "免费公开",
       "quality": "中高",
       "tags": [
@@ -524,7 +524,7 @@
       ],
       "target_audience": "LLM/多模态、Agent后端、RAG/评测、AI产品、数据与增长岗位",
       "direction": "视频生成、多模态模型与应用",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-11-23 已改为飞书招聘页，并看到产品、销售与营销等在招岗位。投递前以该页实时信息为准。"
     },
     {
       "name": "腾讯",
@@ -576,7 +576,7 @@
       ],
       "target_audience": "游戏 AI、强化学习、智能体、虚拟人、工业机器人和 AI 产品人才",
       "direction": "游戏 AI、智能体、虚拟人、工业机器人",
-      "risk": "页面可能同时承担团队介绍，需确认具体在招岗位和正式投递链路。"
+      "risk": "页面可能同时承担团队介绍，需确认具体在招岗位和正式投递链路。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "文远知行 WeRide",
@@ -592,7 +592,7 @@
       ],
       "target_audience": "感知/规划/控制、数据闭环、仿真、车端工程、平台后端与商业化岗位",
       "direction": "自动驾驶算法、机器人与工程",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "无问芯穹 Infinigence",
@@ -627,7 +627,7 @@
       ],
       "target_audience": "软件工程、数据、AI产品、运营与商业化岗位；需按招聘页筛选",
       "direction": "大厂 AI、社区、推荐与产品",
-      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。"
+      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "小马智行 Pony.ai",
@@ -643,7 +643,7 @@
       ],
       "target_audience": "感知/规划/控制、数据闭环、仿真、车端工程、平台后端与商业化岗位",
       "direction": "自动驾驶算法、机器人与工程",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "小米",
@@ -661,7 +661,7 @@
       ],
       "target_audience": "感知/规划/控制、数据闭环、仿真、车端工程、平台后端与商业化岗位",
       "direction": "大厂 AI、终端、汽车与产品",
-      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。"
+      "risk": "长图为二手求职清单；岗位和业务线须在官网实时核对。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "演语科技 LiblibAI",
@@ -747,7 +747,7 @@
       ],
       "target_audience": "LLM/多模态、Agent后端、RAG/评测、AI产品、数据与增长岗位",
       "direction": "基础模型、Agent 与产品",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "智平方 AI² Robotics",
@@ -764,7 +764,7 @@
       ],
       "target_audience": "机器人算法、感知/规划、运动控制、嵌入式、硬件、供应链与机器人产品岗位",
       "direction": "具身智能、机器人算法与工程",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "智谱 Zhipu",
@@ -798,7 +798,7 @@
       ],
       "target_audience": "机器人算法、感知/规划、运动控制、嵌入式、硬件、供应链与机器人产品岗位",
       "direction": "人形机器人、具身智能与算法",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "字节跳动 Seed",
@@ -820,9 +820,9 @@
     },
     {
       "name": "DeepLang 深言科技",
-      "url": "https://www.deeplang.ai/",
+      "url": "https://deeplang.jobs.feishu.cn/index/position/list",
       "type": "公司招聘官网",
-      "intro": "大模型和自然语言方向公司官网。",
+      "intro": "大模型与自然语言公司的官方飞书招聘页。",
       "access": "免费公开",
       "quality": "中高",
       "tags": [
@@ -833,7 +833,7 @@
       ],
       "target_audience": "NLP、大模型训练与应用、智能产品和工程化人才",
       "direction": "大模型、自然语言、智能产品",
-      "risk": "当前来源偏官网，需进一步确认岗位是否仍开放及投递方式。"
+      "risk": "2026-11-23 已从公司官网改为飞书招聘页，并看到 AI Agent 工程师、AI 产品运营经理和 AI Agent 产品经理。投递前以该页实时信息为准。"
     },
     {
       "name": "DeepSeek 深度求索",
@@ -850,7 +850,7 @@
       ],
       "target_audience": "LLM/多模态、Agent后端、RAG/评测、AI产品、数据与增长岗位",
       "direction": "基础模型、训练推理与研究",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "Manus",
@@ -869,7 +869,7 @@
       ],
       "target_audience": "Agent 工程、全栈、模型应用、AI 产品、设计和全球增长人才",
       "direction": "通用 Agent、AI 应用、全球化产品",
-      "risk": "岗位全球化程度高，需核验办公地点、语言和时区要求。"
+      "risk": "岗位全球化程度高，需核验办公地点、语言和时区要求。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。https://manus.im/careers 为 404，继续使用现有招聘页 URL。"
     },
     {
       "name": "MiniMax 稀宇科技",
@@ -887,7 +887,7 @@
       ],
       "target_audience": "LLM/多模态、Agent后端、RAG/评测、AI产品、数据与增长岗位",
       "direction": "多模态大模型、Agent 与产品",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "Momenta 魔门塔",
@@ -903,7 +903,7 @@
       ],
       "target_audience": "感知/规划/控制、数据闭环、仿真、车端工程、平台后端与商业化岗位",
       "direction": "自动驾驶算法、数据与工程",
-      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。"
+      "risk": "融资/估值/营收来自用户截图，未逐项完成独立审计。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
     },
     {
       "name": "Monica",
@@ -921,7 +921,7 @@
       ],
       "target_audience": "AI 产品、浏览器/客户端、全栈、增长和国际化人才",
       "direction": "AI 助手、浏览器产品、全球化 AI 应用",
-      "risk": "当前未定位到独立招聘页，需人工确认是否在招及投递入口。"
+      "risk": "当前未定位到独立招聘页，需人工确认是否在招及投递入口。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。2026-12-07 /careers、/jobs、/join 均为 404，给定 URL 仍是产品首页。"
     },
     {
       "name": "AIJobs.ai China",
@@ -1216,6 +1216,794 @@
       "target_audience": "关注该公司方向的技术、产品或运营候选人",
       "direction": "对话式 AI、语音语言大模型",
       "risk": "2026-11-21 打开 https://aispeech.zhiye.com/ 返回 200，标题为「思必驰科技股份有限公司」。官网加入我们页 https://aispeech.com/about/joinus 提供 hr@aispeech.com。南开大学等就业网转载 2027 届校园招聘，并给出 https://aispeech.zhiye.com/Campus。 岗位以官网实时信息为准。"
+    },
+    {
+      "name": "Eazo",
+      "url": "https://eazo.ai/zh-CN/careers",
+      "type": "公司招聘官网",
+      "intro": "Eazo 官方招聘页。2026-12-07 可见 Agent 工程师（旧金山或新加坡）、增长、设计工程师，并有人才社区/候补名单入口。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "AI应用/FDE",
+        "创业公司",
+        "技术岗位",
+        "产品/设计/运营",
+        "海外/出海"
+      ],
+      "target_audience": "想做 Agent 系统、增长或生成式界面的工程、设计和增长候选人",
+      "direction": "Agentic Web、Agent 系统与生成式界面",
+      "risk": "2026-11-19 曾按停招结论排除。2026-11-23、2026-11-30 与 2026-12-07 打开 https://eazo.ai/zh-CN/careers 与 https://eazo.ai/careers 后，招聘仍然开放：中文页标题「加入 Eazo：共建 Agentic Web」，英文页标题「Careers at Eazo: Build the Agentic Web」。2026-12-07 可见开放职位：Agent 工程师（旧金山或新加坡）、增长、设计工程师，并有人才社区/候补名单入口。以官方招聘页为准，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "极佳视界 GigaAI",
+      "url": "https://gigaai0118.jobs.feishu.cn/index",
+      "type": "公司招聘官网",
+      "intro": "极佳视界官方飞书招聘页，可见世界模型、视频生成与具身算法等岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "具身智能/机器人",
+        "创业公司",
+        "技术岗位"
+      ],
+      "target_audience": "多模态、世界模型、具身算法、机器人和 AI 基础设施候选人",
+      "direction": "世界模型、视频生成与具身智能",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "曦望 Sunrise",
+      "url": "https://jobs.sunrise-ai.com/",
+      "type": "公司招聘官网",
+      "intro": "曦望官方招聘页，可见 GPU 验证、推理性能和大模型系统岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI基础设施",
+        "AI/大模型",
+        "技术岗位",
+        "创业公司"
+      ],
+      "target_audience": "GPU 架构、验证、推理优化、系统软件和 AI 基础设施候选人",
+      "direction": "推理 GPU、AI 芯片与算力基础设施",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "Rokid 灵伴科技",
+      "url": "https://rokid-jungle.jobs.feishu.cn/index",
+      "type": "公司招聘官网",
+      "intro": "Rokid 官方飞书招聘页，可见硬件、产品和市场岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI硬件",
+        "创业公司",
+        "技术岗位",
+        "产品/设计/运营"
+      ],
+      "target_audience": "AR/AI 硬件、交互、产品和市场候选人",
+      "direction": "AR 眼镜、人机交互与 AI 硬件",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "Tapnow",
+      "url": "https://www.tapnow.ai/zh/careers/jobs",
+      "type": "公司招聘官网",
+      "intro": "TapNow 官方招聘页，标题为「TapNow 开放岗位」，并写明 5 个职位开放（工程 3、设计 1、产品 1）。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "AI应用/FDE",
+        "创业公司",
+        "技术岗位",
+        "产品/设计/运营"
+      ],
+      "target_audience": "想做 AI 创作工具的工程、设计和产品候选人",
+      "direction": "AI 创作系统与 Agent 产品",
+      "risk": "2026-11-30 官方页写明 5 个职位开放，作为在招证据保留。2026-12-07 页面标题仍为「TapNow 开放岗位」，并仍写明 5 个职位开放。投递前以该页实时信息为准。"
+    },
+    {
+      "name": "千寻智能 Spirit AI",
+      "url": "https://nwd4iy9rd2s.jobs.feishu.cn/campusofSpiritAI/",
+      "type": "公司招聘官网",
+      "intro": "千寻智能官方飞书校园招聘页，可见算法等在招岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位",
+        "校招/实习"
+      ],
+      "target_audience": "机器人算法、感知、控制和机器人产品岗位",
+      "direction": "具身智能 / 机器人",
+      "risk": "本次确认的是校园招聘门户。 2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "自变量机器人 X Square",
+      "url": "https://x2-robot.jobs.feishu.cn/index/position/list",
+      "type": "公司招聘官网",
+      "intro": "自变量机器人官方飞书招聘页。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "机器人算法、系统和产品岗位",
+      "direction": "具身智能 / 机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "它石智航 TARS",
+      "url": "https://tarsrobot.jobs.feishu.cn/index",
+      "type": "公司招聘官网",
+      "intro": "它石智航官方飞书社招页。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "机器人算法、交付、产品和行业岗位",
+      "direction": "具身智能 / 机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "星动纪元 Robot Era",
+      "url": "https://k0fqxcszc9.jobs.feishu.cn/",
+      "type": "公司招聘官网",
+      "intro": "星动纪元官方飞书招聘页，可见机器人强化学习与遥操作等岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "机器人学习、遥操作、云服务和机器人系统候选人",
+      "direction": "具身智能 / 机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "非夕科技 Flexiv",
+      "url": "https://flexivrobotics.jobs.feishu.cn/index/",
+      "type": "公司招聘官网",
+      "intro": "非夕科技官方飞书招聘页。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "机器人测试、软件、销售和工业应用候选人",
+      "direction": "自适应机器人与工业具身智能",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "苏度科技 Sudo Robotics",
+      "url": "https://wcn7iq2vq1am.jobs.feishu.cn/863711",
+      "type": "公司招聘官网",
+      "intro": "苏度科技官方飞书招聘页，可见世界模型与机器人学习岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "AI/大模型",
+        "技术岗位"
+      ],
+      "target_audience": "世界模型、机器人学习和 Real-to-Sim 研究员",
+      "direction": "具身智能 / 机器人开发平台",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "松延动力 Noetix",
+      "url": "https://noetixrobotics.jobs.feishu.cn/index",
+      "type": "公司招聘官网",
+      "intro": "松延动力官方飞书招聘页，可见具身模型部署和运控岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "机器人运控、模型部署和制造工艺候选人",
+      "direction": "具身智能 / 机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "众擎机器人 EngineAI",
+      "url": "https://dx3a2bminsq.jobs.feishu.cn/index",
+      "type": "公司招聘官网",
+      "intro": "众擎机器人官方飞书招聘页，可见机器人产品岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位",
+        "产品/设计/运营"
+      ],
+      "target_audience": "机器人整机、具身产品和系统候选人",
+      "direction": "具身智能 / 机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "加速进化 Booster Robotics",
+      "url": "https://booster.jobs.feishu.cn/index",
+      "type": "公司招聘官网",
+      "intro": "加速进化官方飞书招聘页，可见具身智能基础设施等岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "具身数据、基础设施和机器人设计候选人",
+      "direction": "具身智能 / 机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "日冕开物 RIMBOT",
+      "url": "https://rimbot.chuyihr.com/careers",
+      "type": "公司招聘官网",
+      "intro": "日冕开物官方招聘页，可见具身硬件、测试和产品岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "具身算法、硬件、测试和机器人产品候选人",
+      "direction": "具身智能 / 机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "北京人形机器人创新中心",
+      "url": "https://zitd5je6f7j.jobs.feishu.cn/index",
+      "type": "公司招聘官网",
+      "intro": "北京人形机器人创新中心官方飞书招聘页，可见运动控制、结构和仿真岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "运动控制、结构、仿真和人形机器人系统候选人",
+      "direction": "人形机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "出门问问 Mobvoi",
+      "url": "https://mobvoi.jobs.feishu.cn/index",
+      "type": "公司招聘官网",
+      "intro": "出门问问官方飞书招聘页，可见 AI Agent 与全栈岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "AI应用/FDE",
+        "技术岗位"
+      ],
+      "target_audience": "Agent、全栈和 AI 产品候选人",
+      "direction": "AIGC、语音与 AI 硬件",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "天谱乐 Tunee",
+      "url": "https://www.tianpuyue.cn/careers",
+      "type": "公司招聘官网",
+      "intro": "天谱乐官方招聘页，可见 AI 音乐算法与推理加速岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "AI应用/FDE",
+        "创业公司",
+        "技术岗位"
+      ],
+      "target_audience": "音频算法、推理加速和 AI 音乐产品候选人",
+      "direction": "AI 音乐与音频生成",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "昆仑万维 Skywork",
+      "url": "https://jobs.kunlun.com/",
+      "type": "公司招聘官网",
+      "intro": "昆仑万维官方招聘页，可见视频数据、商业化产品和海外营销岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "AI应用/FDE",
+        "技术岗位",
+        "海外/出海"
+      ],
+      "target_audience": "大模型数据、AIGC 产品和海外增长候选人",
+      "direction": "大模型、AIGC 与海外商业化",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "壁仞科技",
+      "url": "https://app.mokahr.com/social-recruitment/biren/44726#/jobs",
+      "type": "公司招聘官网",
+      "intro": "壁仞科技官方社招页，可见 AI 编译器和芯片工程岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI基础设施",
+        "技术岗位",
+        "创业公司"
+      ],
+      "target_audience": "GPU 架构、编译器、SoC 和系统软件候选人",
+      "direction": "通用 GPU 与 AI 芯片",
+      "risk": "官网 /join/ 未列出职位；本次使用该页指向的 Moka 社招入口。 2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "星尘智能 Astribot",
+      "url": "https://app.mokahr.com/social-recruitment/astribot/144861#/jobs",
+      "type": "公司招聘官网",
+      "intro": "星尘智能官方社招页。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "机器人产品和传播、工程候选人",
+      "direction": "具身智能 / 机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "星海图 Galaxea",
+      "url": "https://www.galaxea-ai.com/zh/jobs.html",
+      "type": "公司招聘官网",
+      "intro": "星海图官方招聘页，页面写明找到数十个职位，含运控、导航和测试。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "机器人运控、导航、测试和灵巧手候选人",
+      "direction": "具身智能 / 机器人",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "智象未来 HiDream.ai",
+      "url": "https://hidreamai.com/home/careers",
+      "type": "公司招聘官网",
+      "intro": "智象未来官方招聘页，可见 AI 工程师、多模态算法和 Infra 岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "创业公司",
+        "技术岗位"
+      ],
+      "target_audience": "多模态算法、AI Infra 和全栈候选人",
+      "direction": "多模态生成与大模型",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "灵心巧手 Linkerbot",
+      "url": "https://linkerbot.cn/about/join/",
+      "type": "公司招聘官网",
+      "intro": "灵心巧手官方招聘页，可见具身智能算法、现场支持和工艺岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "具身智能/机器人",
+        "技术岗位"
+      ],
+      "target_audience": "具身算法、现场交付和工艺候选人",
+      "direction": "灵巧手与具身智能",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
+    },
+    {
+      "name": "旷视 Megvii",
+      "url": "https://app.mokahr.com/social-recruitment/megviihr/38641#/jobs",
+      "type": "公司招聘官网",
+      "intro": "旷视官方社招页，可见视觉算法和研发岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "技术岗位"
+      ],
+      "target_audience": "视觉算法、后端和行业交付候选人",
+      "direction": "视觉 AI 与行业应用",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "卓驭科技",
+      "url": "https://we.zyt.com/social/jobs",
+      "type": "公司招聘官网",
+      "intro": "卓驭科技官方社招页，可见具身算法、测试和系统岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "具身智能/机器人",
+        "技术岗位",
+        "创业公司"
+      ],
+      "target_audience": "具身算法、机器人系统、测试和软件候选人",
+      "direction": "自动驾驶与具身智能",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。"
+    },
+    {
+      "name": "PPIO 派欧云",
+      "url": "https://ppio.com/about?index=1",
+      "type": "公司招聘官网",
+      "intro": "PPIO 官方加入我们页面，列出算法、容器云和 GPU 算力等热招岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI基础设施",
+        "AI/大模型",
+        "技术岗位",
+        "海外/出海"
+      ],
+      "target_audience": "算法、云原生、GPU 算力和海外运营候选人",
+      "direction": "Agentic Cloud 与 GPU 算力",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "方寸跃迁 Fangcun Leap",
+      "url": "https://platform.fangcunleap.com/careers",
+      "type": "公司招聘官网",
+      "intro": "方寸跃迁官方招聘页，Open roles 中 AI Safety Engineer（LLM track）状态为 Hiring。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "创业公司",
+        "技术岗位"
+      ],
+      "target_audience": "LLM 安全、红队和模型训练候选人",
+      "direction": "大模型安全",
+      "risk": "2026-11-23 已打开官方招聘页并看到在招岗位，投递前以该页实时信息为准。2026-12-07 未能从公开招聘页确认在招岗位，先保留来源、暂不作为已确认在招。本周首页入口看不清具体岗位名。"
+    },
+    {
+      "name": "商汤科技 SenseTime",
+      "url": "https://hr-jobs.sensetime.com/exp/position/list",
+      "type": "公司招聘官网",
+      "intro": "商汤科技官方招聘门户，公开可浏览大模型、多模态、AI 产品与基础设施等在招岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "技术岗位",
+        "产品/设计/运营"
+      ],
+      "target_audience": "大模型、多模态、AI 基础设施、数据平台与 AI 产品候选人",
+      "direction": "大模型、多模态、AI 基础设施与应用",
+      "risk": "岗位列表以官方招聘页实时结果为准，投递前需确认岗位仍开放。"
+    },
+    {
+      "name": "德塔智能",
+      "url": "https://scnrtmmwx9sj.jobs.feishu.cn/index",
+      "type": "公司招聘官网",
+      "intro": "德塔智能（Delta Intelligence）官方飞书招聘页，公司介绍页为 https://deltai.com/careers。可见具身智能算法与机器人系统等岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "具身智能",
+        "技术岗位",
+        "创业公司"
+      ],
+      "target_audience": "具身智能算法、机器人系统与相关岗位候选人",
+      "direction": "具身智能、机器人系统与大模型",
+      "risk": "官网招贤纳士页会跳转飞书招聘门户，请以飞书页当前开放岗位为准。"
+    },
+    {
+      "name": "天数智芯",
+      "url": "https://app.mokahr.com/social-recruitment/iluvatar/98705#/jobs",
+      "type": "公司招聘官网",
+      "intro": "天数智芯官方 Moka 社会招聘门户，可浏览芯片与软件研发等相关在招岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI芯片",
+        "技术岗位"
+      ],
+      "target_audience": "AI 芯片、系统和软件研发候选人",
+      "direction": "AI 芯片与计算",
+      "risk": "页面为官方 ATS，岗位以当前列表为准。"
+    },
+    {
+      "name": "剂泰科技 METiS",
+      "url": "https://app.mokahr.com/social-recruitment/metis/47224#/jobs",
+      "type": "公司招聘官网",
+      "intro": "剂泰科技 METiS 官方 Moka 社会招聘门户，面向 AI 驱动药物设计与生物医药岗位。",
+      "access": "免费公开",
+      "quality": "中",
+      "tags": [
+        "AI应用",
+        "技术岗位"
+      ],
+      "target_audience": "AIDD、计算药物设计与生物医药研发候选人",
+      "direction": "AI 制药与生物医药",
+      "risk": "岗位偏生物医药与 AIDD，请按候选人方向筛选。"
+    },
+    {
+      "name": "第四范式",
+      "url": "https://app.mokahr.com/social-recruitment/4paradigm/102013#/jobs",
+      "type": "公司招聘官网",
+      "intro": "第四范式官方 Moka 社会招聘门户，可见大模型系统与算法等在招岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "技术岗位"
+      ],
+      "target_audience": "大模型系统、算法与相关岗位候选人",
+      "direction": "企业 AI 与大模型系统",
+      "risk": "岗位以官方 ATS 当前列表为准。"
+    },
+    {
+      "name": "寒武纪",
+      "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/jobs",
+      "type": "公司招聘官网",
+      "intro": "寒武纪官方 Moka 校园招聘门户，可见大模型推理优化、算法等校招与实习岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI芯片",
+        "校招/实习",
+        "技术岗位"
+      ],
+      "target_audience": "应届生、实习生及 AI 芯片与大模型系统方向候选人",
+      "direction": "AI 芯片、系统与大模型推理",
+      "risk": "本条写入的是已确认有岗位的校园招聘门户；社招入口如有开放需到官网再确认。"
+    },
+    {
+      "name": "知乎",
+      "url": "https://app.mokahr.com/apply/zhihu/78336#/jobs",
+      "type": "公司招聘官网",
+      "intro": "知乎官方招聘门户（Moka），可见多模态算法与 AI 相关岗位。",
+      "access": "免费公开",
+      "quality": "中",
+      "tags": [
+        "AI/大模型",
+        "技术岗位",
+        "产品/设计/运营"
+      ],
+      "target_audience": "多模态算法、AI 产品与相关岗位候选人",
+      "direction": "社区产品中的多模态与 AI 应用",
+      "risk": "公司主体是社区平台，请按 AI 相关岗位筛选，不要把所有职能岗都当作目标机会。"
+    },
+    {
+      "name": "美图 Meitu",
+      "url": "https://hr.meitu.com/",
+      "type": "公司招聘官网",
+      "intro": "美图官方招聘站，可见 AIGC、AI 视频工具与海外商业化等在招岗位。",
+      "access": "免费公开",
+      "quality": "中",
+      "tags": [
+        "AI应用",
+        "产品/设计/运营",
+        "海外/出海"
+      ],
+      "target_audience": "AIGC、AI 视频、增长与海外商业化候选人",
+      "direction": "影像与视频 AI 应用、出海与商业化",
+      "risk": "岗位覆盖面较广，请按 AI 与出海相关方向筛选。"
+    },
+    {
+      "name": "彩云科技",
+      "url": "https://www.caiyunapp.com/jobs/",
+      "type": "公司招聘官网",
+      "intro": "彩云科技官方加入我们页，可浏览产品、商务等在招岗位。",
+      "access": "免费公开",
+      "quality": "中",
+      "tags": [
+        "AI应用",
+        "产品/设计/运营"
+      ],
+      "target_audience": "AI 应用产品与商业化候选人",
+      "direction": "AI 应用与产品",
+      "risk": "页面岗位由官网配置接口加载，请以页面当前列表为准。"
+    },
+    {
+      "name": "谱乐 AI",
+      "url": "https://yourmusic.fun/zh/join",
+      "type": "公司招聘官网",
+      "intro": "谱乐 AI 官方加入页，面向 AI 音乐应用的增长、运营与研发实习等岗位。不要与天谱乐 Tunee 混淆。",
+      "access": "免费公开",
+      "quality": "中",
+      "tags": [
+        "AI应用",
+        "产品/设计/运营",
+        "创业公司"
+      ],
+      "target_audience": "AI 音乐产品、增长与运营候选人",
+      "direction": "AI 音乐应用",
+      "risk": "与清单中的「天谱乐 Tunee」不是同一家公司，搜岗时必须按名称严格区分。"
+    },
+    {
+      "name": "Paradoox AI",
+      "url": "https://paradoox.ai/en/join",
+      "type": "公司招聘官网",
+      "intro": "Paradoox AI 官方 Join 页。2026-12-07 可见 Full-stack Engineer、LLM R&D Engineer、GTM User Growth。",
+      "access": "免费公开",
+      "quality": "中",
+      "tags": [
+        "AI/大模型",
+        "技术岗位",
+        "创业公司"
+      ],
+      "target_audience": "LLM 研发、全栈与增长候选人",
+      "direction": "大模型应用与研究",
+      "risk": "2026-12-07 打开 https://paradoox.ai/en/join 可见 Full-stack Engineer、LLM R&D Engineer、GTM User Growth（广州南沙，页面标注 2026-07 发布）。投递前以该页实时信息为准。"
+    },
+    {
+      "name": "米羊科技 / 白艾莉 Alice",
+      "url": "https://miyang.cn/careers",
+      "type": "公司招聘官网",
+      "intro": "米羊科技（Alice / 白艾莉）官方招聘页，可见 Harness 工程、大模型后训练、产品与增长等岗位，地点包括上海与首尔。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "创业公司",
+        "技术岗位",
+        "海外/出海"
+      ],
+      "target_audience": "Agent/Harness 工程、大模型后训练、产品与增长候选人",
+      "direction": "AI 原生角色/Agent 产品，含海外岗位",
+      "risk": "对外产品名可能写作白艾莉或 Alice，请按官方主体「米羊科技」匹配，不要与其他团队混淆。"
+    },
+    {
+      "name": "Creao AI",
+      "url": "https://creao.ai/careers",
+      "type": "公司招聘官网",
+      "intro": "Creao AI 官方招聘页（也可转到 careers.creao.ai），可见 Agent 全栈、平台安全与增长等岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI/大模型",
+        "创业公司",
+        "技术岗位"
+      ],
+      "target_audience": "Agent 工程、平台与产品增长候选人",
+      "direction": "Agent 产品与平台",
+      "risk": "页面为招聘站跳转，请以官方 careers 页当前列表为准。"
+    },
+    {
+      "name": "Ambi AI",
+      "url": "https://www.ambi.ai/careers.html",
+      "type": "公司招聘官网",
+      "intro": "Ambi AI 官方 Careers 页，公开接口可读取开放岗位。",
+      "access": "免费公开",
+      "quality": "中",
+      "tags": [
+        "创业公司",
+        "技术岗位",
+        "海外/出海"
+      ],
+      "target_audience": "产品工程师与海外增长候选人",
+      "direction": "AI 产品与海外增长",
+      "risk": "页面可能先显示 Loading，请以官方 careers 接口或列表加载后的岗位为准。"
+    },
+    {
+      "name": "沐曦集成电路",
+      "url": "https://recruitment.metax-tech.com/social-recruitment/metax-tech/58147#/jobs",
+      "type": "公司招聘官网",
+      "intro": "沐曦集成电路官方招聘入口，可见 GPU、驱动与 AI 编译器等在招岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI芯片",
+        "技术岗位"
+      ],
+      "target_audience": "GPU、系统软件与 AI 编译器候选人",
+      "direction": "GPU 与 AI 芯片软件栈",
+      "risk": "请以官方 ATS 当前列表为准；不要与其他芯片公司混淆。官网加入页 https://www.metax-tech.com/join.html 指向该社招入口。"
+    },
+    {
+      "name": "Zeabur",
+      "url": "https://zeabur.com/careers",
+      "type": "公司招聘官网",
+      "intro": "Zeabur 官方招聘页，标题为 Careers - Zeabur。2026-12-07 可见 Platform Engineer、Support Engineer、Design Engineer、Technical Account Manager、Sales Development Representative、Customer Success Manager，地点为 Taipei / Remote。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "创业公司",
+        "技术岗位",
+        "产品/设计/运营",
+        "海外/出海",
+        "远程"
+      ],
+      "target_audience": "开发者工具、云平台工程、客户成功与销售候选人",
+      "direction": "云部署与开发者平台",
+      "risk": "2026-12-07 已打开官方招聘页并看到上述在招岗位。投递前以该页实时信息为准。"
+    },
+    {
+      "name": "Bot Auto",
+      "url": "https://job-boards.greenhouse.io/botauto",
+      "type": "公司招聘官网",
+      "intro": "Bot Auto 官方 Greenhouse 招聘页，标题为 Jobs at Bot Auto。2026-12-07 可见 Algorithm Engineer（Deep Learning & Vision、Reinforcement Learning）、GPU Engineer、Planning & Control Engineer、Mechanical Engineer、Intern Deep Learning Engineer、Network Engineer、Onboard Infrastructure Engineer、Senior Software Engineer 等岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "自动驾驶",
+        "技术岗位",
+        "创业公司",
+        "海外/出海"
+      ],
+      "target_audience": "自动驾驶算法、GPU、规划控制与车载软件候选人",
+      "direction": "自动驾驶货运",
+      "risk": "2026-12-07 已打开官方招聘页并看到上述在招岗位。岗位地点多为 Houston 或旧金山湾区，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "Waybox",
+      "url": "https://waybox.ai/careers",
+      "type": "公司招聘官网",
+      "intro": "Waybox 官方招聘页，标题为 Careers | Waybox。2026-12-07 可见 Device Software Engineer（页面标题为 Embedded Linux Device Software Engineer）、Full-Stack Engineer、Product Design Engineer、Visual Designer，以及 Social, Content & Community、Product Strategy & Brand、Management Trainee 等实习岗位。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI硬件",
+        "创业公司",
+        "技术岗位",
+        "产品/设计/运营",
+        "海外/出海",
+        "校招/实习"
+      ],
+      "target_audience": "车载 AI 硬件的设备软件、全栈、产品设计与设计候选人",
+      "direction": "车载 AI 原生消费硬件",
+      "risk": "2026-12-07 已打开官方招聘页并看到上述在招岗位。投递邮箱为 talent@waybox.ai，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "闪念贝壳",
+      "url": "https://join.roundreddot.cn/",
+      "type": "公司招聘官网",
+      "intro": "闪念贝壳官方加入页，标题为「加入闪念贝壳 — Always Building」。2026-12-07 可见 Agent Harness 研发工程师、AI Agent 测试工程师、硬件渠道运营｜海内外方向，以及海外品牌负责人、AI 产品经理、海外 TikTok 红人运营。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI应用/FDE",
+        "AI/大模型",
+        "创业公司",
+        "技术岗位",
+        "产品/设计/运营",
+        "海外/出海"
+      ],
+      "target_audience": "Agent 工程、AI 测试、产品与海内外渠道候选人",
+      "direction": "AI 思维助手与 Agent 产品",
+      "risk": "2026-12-07 已打开官方招聘页并看到上述在招岗位。简历投递邮箱为 join@ideaos.com，投递前以该页实时信息为准。"
+    },
+    {
+      "name": "Dify",
+      "url": "https://join.dify.ai/roles.html",
+      "type": "公司招聘官网",
+      "intro": "Dify 官方开放职位页。2026-12-07 可见 AI Solutions Architect Intern、Solutions Architect、Tech sales、Forward Deployed Engineer、Content Marketing、Product Marketing Manager、UI/UX Designer。",
+      "access": "免费公开",
+      "quality": "中高",
+      "tags": [
+        "AI应用/FDE",
+        "AI/大模型",
+        "创业公司",
+        "技术岗位",
+        "产品/设计/运营",
+        "海外/出海"
+      ],
+      "target_audience": "AI 应用解决方案、前端部署工程、产品市场与设计候选人",
+      "direction": "开源 AI 应用开发平台与企业落地",
+      "risk": "https://dify.ai/careers 为 404。https://join.dify.ai/ 是官方加入页，首页会把地点以 China 开头的职位从列表中隐藏，只在计数里显示开放职位数。2026-12-07 打开 https://join.dify.ai/roles.html 后看到上述 7 个岗位名。投递前以该页实时信息为准。"
     }
   ]
 }
